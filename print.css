@@ -1,0 +1,29 @@
+nav,
+footer {
+   display: none;
+}
+a[href^="http"]::after {
+   content: "(" attr(href) ")";
+}
+body {
+   font-size: 10pt;
+   background-image: none;
+   font-family: serif;
+   color: black;
+
+}
+#container{
+    width: 100%;
+    margin: 0;
+}
+header {
+   background: none;
+}
+img {
+   display: none;
+}
+ul {
+   list-style-type: none;
+   padding-left: 0;
+   margin: 0;
+}

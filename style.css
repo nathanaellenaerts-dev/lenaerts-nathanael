@@ -1,0 +1,271 @@
+body {
+   font-family: "Commissioner", sans-serif;
+   width: 100%;
+   margin: 0;
+   padding: 0;
+}
+main {
+   width: 90vw;
+   margin: auto;
+}
+header {
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 80vh;
+   background: url("images/cuisine-terroir1.jpg") no-repeat center;
+   background-size: cover;
+   color: black;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+}
+header a {
+   color: black;
+}
+
+nav ul {
+   display: flex;
+   gap: 20px;
+   padding: 10px 20px;
+   color: white;
+   align-items: center;
+}
+.bouton-orange {
+   animation: cta 2s 1s infinite linear alternate;
+   padding: 8px 12px;
+   border-radius: 10px;
+}
+#contenu1 {
+   display: flex;
+   text-align: center;
+   flex-direction: column;
+}
+#contenu1 div {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 30px;
+}
+#contenu2 {
+   display: flex;
+   flex-direction: column;
+   text-align: center;
+   background-color: rgba(244, 165, 96, 0.434);
+}
+#contenu2 div {
+   display: flex;
+   justify-content: space-around;
+}
+#contenu3 {
+   display: flex;
+   text-align: center;
+   flex-direction: column;
+}
+#contenu3 .carte {
+   display: flex;
+}
+#contenu3 article {
+   width: 28%;
+   display: flex;
+   flex-direction: column;
+}
+
+#contenu3 img {
+   width: 100%;
+   height: 250px;
+   object-fit: cover;
+}
+.prixetbouton {
+   display: flex;
+   justify-content: space-between;
+   margin-left: 30%;
+   margin-right: 30%;
+}
+.prixetbouton a {
+   color: orange;
+}
+#lechef {
+   display: flex;
+   margin-right: 28%;
+   margin-left: 28%;
+   margin-bottom: 5%;
+   gap: 150px;
+}
+#lechef div {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   flex: 1;
+}
+#lechef figure {
+   flex: 1;
+   height: auto;
+   min-height: 300px;
+}
+#lechef figure img {
+   width: 100%;
+   height: 100%;
+   object-fit: contain;
+}
+footer {
+   display: flex;
+   background-color: black;
+   color: white;
+   justify-content: space-around;
+   flex-wrap: wrap;
+}
+footer img {
+   height: 250px;
+}
+footer .infos {
+   display: flex;
+   flex-direction: column;
+   gap: 17px;
+}
+.social-icons a {
+   margin-left: 15px;
+}
+.social-icons p {
+   margin-left: 25px;
+}
+.copyright {
+   width: 100%;
+   flex-basis: 100%;
+   text-align: center;
+   padding-top: 20px;
+   border-top: 1px solid white;
+   margin-top: 20px;
+}
+.copyright p {
+   margin: 0;
+   font-size: 12px;
+}
+button {
+   background-color: orange;
+   border-radius: 10px;
+}
+#contenu2 i {
+   color: orange;
+   animation: clignotement 1.5s linear infinite alternate;
+}
+#contenu2 article h2 {
+   color: orange;
+   animation: clignotement 1.5s linear infinite alternate;
+}
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+   header {
+      background-image: none;
+   }
+   #container-responsive {
+      background: url("images/cuisine-terroir1.jpg") no-repeat center;
+   }
+   #contenu1 article {
+      width: 40%;
+   }
+   #contenu1 div {
+      flex-wrap: wrap;
+   }
+   #descriptionplat {
+      display: none;
+   }
+   .prixetbouton {
+      flex-direction: column;
+   }
+   footer .infos {
+      display: none;
+   }
+}
+@media screen and (max-width: 767px) {
+   header {
+      background-image: none;
+   }
+   #container-responsive {
+      background: url("images/cuisine-terroir1.jpg") no-repeat center;
+   }
+   #contenu1 article {
+      width: 80%;
+   }
+   #contenu1 div {
+      flex-direction: column;
+      flex-wrap: wrap;
+      margin: auto;
+   }
+   #descriptionplat {
+      display: none;
+   }
+   .prixetbouton {
+      flex-direction: column;
+   }
+   footer .infos {
+      display: none;
+   }
+   .carte {
+      flex-direction: column;
+   }
+   .carte article {
+      min-width: 80%;
+      margin: auto;
+   }
+   nav ul {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+   }
+   .bouton-orange {
+      align-self: center;
+      margin-top: 10px;
+   }
+   #lechef {
+      margin-right: 0;
+      margin-left: 0;
+      gap: 20px;
+   }
+   #lechef figure {
+      min-height: 250px;
+   }
+   ul li:nth-child(4) {
+      display: none;
+   }
+   footer div img {
+      display: none;
+   }
+   footer .contact h3 {
+      display: none;
+   }
+   footer .social-icons h3 {
+      display: none;
+   }
+   footer {
+      flex-direction: column;
+      text-align: center;
+   }
+   .copyright {
+      border-top: none;
+      margin-top: 10px;
+      padding-top: 10px;
+   }
+}
+@keyframes cta {
+   from {
+      background-color: orange;
+   }
+   to {
+      background-color: red;
+   }
+}
+@keyframes clignotement {
+   0% {
+      border: none;
+   }
+   50% {
+      border: 2px solid sandybrown;
+      border-radius: 5px;
+   }
+   100% {
+      border: 4px solid orange;
+      border-radius: 10px;
+   }
+}
